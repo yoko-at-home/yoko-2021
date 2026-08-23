@@ -24,7 +24,6 @@ module.exports = {
     "@typescript-eslint",
     "import",
     "simple-import-sort",
-    "react-hooks",
     "tailwindcss",
   ],
   extends: [

@@ -15,9 +15,9 @@
     "cross-spawn": "~7.0.6",
     "json5": "~1.0.2",
     "micromatch": "~4.0.8",
-    "minimatch": "~3.1.2",
-    "nanoid": "~3.3.8",
-    "next": "~13.5.11",
+    "minimatch": "~3.1.5",
+    "nanoid": "~3.3.18",
+    "next": "15.5.21",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "semver": "~6.3.1",
@@ -39,18 +39,23 @@
     "eslint-plugin-simple-import-sort": "^7.0.0",
     "eslint-plugin-tailwindcss": "^3.5.2",
     "fireworks-js": "^1.4.0",
-    "postcss": "~8.4.31",
+    "postcss": "^8.5.23",
     "prettier": "^2.7.1",
     "tailwindcss": "^3.1.4",
     "typescript": "^4.7.4"
   },
   "resolutions": {
-    "minimatch": "^3.1.2",
-    "cross-spawn": "^7.0.6",
-    "semver": "^6.3.1",
-    "json5": "^1.0.2",
+    "brace-expansion": "^1.1.18",
     "braces": "^3.0.3",
-    "js-yaml": "^4.1.1",
-    "brace-expansion": "^1.1.16"
+    "cross-spawn": "^7.0.6",
+    "flatted": "^3.4.2",
+    "js-yaml": "^4.3.1",
+    "json5": "^1.0.2",
+    "minimatch": "^3.1.4",
+    "nanoid": "^3.3.18",
+    "next": "15.5.21",
+    "picomatch": "2.3.2",
+    "postcss": "^8.5.23",
+    "semver": "^6.3.1"
   }
 }
