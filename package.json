@@ -50,6 +50,7 @@
     "semver": "^6.3.1",
     "json5": "^1.0.2",
     "braces": "^3.0.3",
-    "js-yaml": "^4.1.1"
+    "js-yaml": "^4.1.1",
+    "brace-expansion": "^1.1.16"
   }
 }
